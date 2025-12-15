@@ -6,17 +6,10 @@ Welcome to The Grand Campaign's documentation repository! This wiki serves as a 
 
 Quick links to visit common pages.
 
-    <td width="33%" valign="top">
       <h3>For New Contributors</h3>
-    </td>
-    <td width="33%" valign="top">
       <h3>For Developers</h3>
-    </td>
-    <td width="33%" valign="top">
       <h3>For Researchers</h3>
-    </td>
-  </tr>
-  <tr>
+
     <td valign="top">
       <br/><a href="https://docs.google.com/document/d/14tZWYnv09aZ1r9dAnVOeUPJ5hwBTYKkXaAuYpicopcw/edit?tab=t.0#heading=h.z6ne0og04bp5">Onboarding Guide</a><br/><br/>
       <a href="">Environment Setup</a><br/><br/>
