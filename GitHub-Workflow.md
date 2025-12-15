@@ -42,3 +42,11 @@ For a feature to be defined as complete, it must meet the following criteria:
 2. The content contains english localization (i.e. no raw loc keys)
 3. Visual elements use placeholder items at minimum
 4. No debug or other development-exclusive code is present
+
+# Management Standards
+
+## Branch Protection
+
+## Stale Issues
+
+## Project Task Tracker
