@@ -43,16 +43,16 @@ For a feature to be defined as complete, it must meet the following criteria:
 3. Visual elements use placeholder items at minimum
 4. No debug or other development-exclusive code is present
 
-# Management Standards
+## Management Standards
 
-## Branch Protection
+### Branch Protection
 
 Rulesets
 
-## Stale Issues
+### Stale Issues
 
 Check YAML workflow
 
-## Project Task Tracker
+### Project Task Tracker
 
 Check task board
