@@ -8,13 +8,13 @@ Quick links to visit common pages.
 
 <table>
   <tr>
-    <td width="40%" valign="top">
+    <td width="35%" valign="top">
       <h3>For New Contributors</h3>
     </td>
-    <td width="33%" valign="top">
+    <td width="30%" valign="top">
       <h3>For Developers</h3>
     </td>
-    <td width="40%" valign="top">
+    <td width="35%" valign="top">
       <h3>For Researchers</h3>
     </td>
   </tr>
