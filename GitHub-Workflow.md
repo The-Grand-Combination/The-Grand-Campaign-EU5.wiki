@@ -47,6 +47,12 @@ For a feature to be defined as complete, it must meet the following criteria:
 
 ## Branch Protection
 
+Rulesets
+
 ## Stale Issues
 
+Check YAML workflow
+
 ## Project Task Tracker
+
+Check task board
