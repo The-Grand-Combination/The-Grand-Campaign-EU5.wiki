@@ -6,7 +6,7 @@ Welcome to The Grand Campaign's documentation repository! This wiki serves as a 
 
 Quick links to visit common pages.
 
-<table>
+<table width="100%">
   <tr>
     <td width="33%" valign="top">
       <h3>For New Contributors</h3>
