@@ -11,7 +11,7 @@ Quick links to visit common pages.
 🖥️ [Environment Setup]\
 ❓ [FAQ]
 ### 🔨 For Developers
-📏 [Scripting Standards]\
+📏 [Scripting Standards](https://github.com/The-Grand-Combination/The-Grand-Campaign-EU5/wiki/Scripting-Standard)
 🌳 [GitHub Workflow]\
 🏗️ [Project Architecture]
 ### 🔬 For Researchers
