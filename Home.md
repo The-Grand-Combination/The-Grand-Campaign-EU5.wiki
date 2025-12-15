@@ -51,8 +51,8 @@ Specific implementation details for different parts of the world.
 
 [Europe]: The Concert of Europe, the German Confederation, the 1848 Revolutions, etc.\
 [America]: The post-colonial struggles, the slavery debate, and regionalist issues.\
-[Asia]: Modernization and the geopolitical status of the non-western world.
-[Africa]: New colonization mechanics and pop-based nations.
+[Asia]: Modernization and the geopolitical status of the non-western world.\
+[Africa]: New colonization mechanics and pop-based nations.\
 [Australia & Oceania]: New Imperialism in the Pacific.
 
 ## 📣 Contributing to the Wiki
