@@ -6,7 +6,7 @@ Welcome to The Grand Campaign's documentation repository! This wiki serves as a 
 
 Quick links to visit common pages.
 
-<h3>For New Contributors</h3> <h3>For Developers</h3> <h3>For Researchers</h3>
+### For New Contributors ### For Developers ### For Researchers
 
     <td valign="top">
       <br/><a href="https://docs.google.com/document/d/14tZWYnv09aZ1r9dAnVOeUPJ5hwBTYKkXaAuYpicopcw/edit?tab=t.0#heading=h.z6ne0og04bp5">Onboarding Guide</a><br/><br/>
