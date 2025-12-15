@@ -4,10 +4,10 @@ Welcome to The Grand Campaign's documentation repository! This wiki serves as a 
 
 ## Quick Access
 
-Quick links to visit common pages.\
+Quick links to visit common pages.
 
 | For New Contributors | For Developers | For Researchers |
 | :--- | :--- | :--- |
-| Onboarding Guide | Scripting Standards | Historical Sources |
+| [Onboarding Guide](https://docs.google.com/document/d/14tZWYnv09aZ1r9dAnVOeUPJ5hwBTYKkXaAuYpicopcw/edit?usp=sharing) | Scripting Standards | Historical Sources |
 | Environment Setup | Git Workflow | Mapping Information |
 | FAQ | Project Architecture | Demographic Data |
