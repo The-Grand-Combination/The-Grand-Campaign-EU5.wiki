@@ -6,9 +6,9 @@ Welcome to The Grand Campaign's documentation repository! This wiki serves as a 
 
 Quick links to visit common pages.
 
-<table width="100%">
+<table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="40%" valign="top">
       <h3>For New Contributors</h3>
     </td>
     <td width="33%" valign="top">
