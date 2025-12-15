@@ -14,7 +14,7 @@ Quick links to visit common pages.
     <td width="33%" valign="top">
       <h3>For Developers</h3>
     </td>
-    <td width="33%" valign="top">
+    <td width="40%" valign="top">
       <h3>For Researchers</h3>
     </td>
   </tr>
