@@ -6,18 +6,8 @@ Welcome to The Grand Campaign's documentation repository! This wiki serves as a 
 
 Quick links to visit common pages.\
 
-For New Contributors
-***
-For Developers
-***
-For Researchers
-***
-Onboarding Guide
-Scripting Standards
-Historical Sources
-Environment Setup
-GitHub Workflow
-Mapping Information
-FAQ
-Project Architecture
-Demographic Data
+| For New Contributors | For Developers | For Researchers |
+| :--- | :--- | :--- |
+| Onboarding Guide | Scripting Standards | Historical Sources |
+| Environment Setup | Git Workflow | Mapping Information |
+| FAQ | Project Architecture | Demographic Data |
