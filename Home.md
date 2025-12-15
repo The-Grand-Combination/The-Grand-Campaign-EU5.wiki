@@ -6,8 +6,6 @@ Welcome to The Grand Campaign's documentation repository! This wiki serves as a 
 
 Quick links to visit common pages.
 
-<table>
-  <tr>
     <td width="33%" valign="top">
       <h3>For New Contributors</h3>
     </td>
@@ -34,5 +32,3 @@ Quick links to visit common pages.
       <a href="">Map Projection Info</a><br/><br/>
       <a href="">Demographics Data</a><br/><br/>
     </td>
-  </tr>
-</table>
