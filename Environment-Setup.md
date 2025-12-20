@@ -1,6 +1,6 @@
-# Work Environment
-
 **This page is a Work in Progress! If you could help us add more information, please do by submitting a PR.**
+
+# Introduction
 
 This page details all the information needed to properly set your work environment up, including all the necessary tools, programs, and configurations.
 
