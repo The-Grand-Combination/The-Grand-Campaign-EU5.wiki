@@ -72,13 +72,15 @@ A high-level comment explaining script groups
 
 No magic numbers (unexplained numeric literals directly inserted into scripts)
 
-    ```
-    # BAD
-    factor = 1.5
+```
+# GOOD
+factor = liberal_consciousness_base_value
+```
 
-    # GOOD
-    factor = liberal_consciousness_base_value
-    ```
+```
+# BAD
+factor = 1.5
+```
 
 Avoid deeply nested logic when possible\
 Break large script blocks into modular blocks
