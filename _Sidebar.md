@@ -6,10 +6,11 @@
 * [Onboarding Guide (External document)](https://docs.google.com/document/d/14tZWYnv09aZ1r9dAnVOeUPJ5hwBTYKkXaAuYpicopcw/edit?usp=sharing)
 * [FAQ]
 
-### 🎓  Guides
+### 🎓  Guides & Tutorials
 * [Environment Setup Guide]
 * [Pull Requests Guide]
 * [Project Management Guide]
+* [Your First Contribution]
 * [Content Scripting Guide]
 * [Logic Guide]
 * [Localization Guide]
