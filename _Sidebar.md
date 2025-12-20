@@ -1,4 +1,7 @@
 # 🧭 Navigation
+
+This section contains some of the most important pages users may want to check out.
+
 ### ⏩ Quick Access
 * [Home](https://github.com/The-Grand-Combination/The-Grand-Campaign-EU5/wiki)
 * [Documentation Index (External document)]
