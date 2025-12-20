@@ -1,4 +1,4 @@
-## 🧭 Navigation
+# 🧭 Navigation
 ### ⏩ Quick Access
 * [Home](https://github.com/The-Grand-Combination/The-Grand-Campaign-EU5/wiki)
 * [Documentation Index (External document)]
