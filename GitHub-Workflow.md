@@ -1,5 +1,7 @@
 # Repository Standards
 
+**This page is a Work in Progress! If you could help us add more information, please do by submitting a PR.**
+
 ## Commit Standards
 
 ### Atomic Commits
