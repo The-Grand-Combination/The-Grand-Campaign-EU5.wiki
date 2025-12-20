@@ -63,6 +63,6 @@ Found a mistake? Please open an issue with the ```documentation``` label.
 
 ## 🔗 External Links
 
-* [Main Repository](https://github.com/The-Grand-Combination/The-Grand-Campaign-EU5)\
-* [Task Tracker](https://github.com/orgs/The-Grand-Combination/projects/6)\
+* [Main Repository](https://github.com/The-Grand-Combination/The-Grand-Campaign-EU5)
+* [Task Tracker](https://github.com/orgs/The-Grand-Combination/projects/6)
 * [Discord Server](https://discord.gg/DmuJcP3hrv)
