@@ -8,7 +8,7 @@ Quick links to visit common pages.
 
 ### 👋 For New Contributors
 📖 [Onboarding Guide](https://docs.google.com/document/d/14tZWYnv09aZ1r9dAnVOeUPJ5hwBTYKkXaAuYpicopcw/edit?usp=sharing)\
-🖥️ [Environment Setup]\
+🖥️ [Environment Setup](https://github.com/The-Grand-Combination/The-Grand-Campaign-EU5/wiki/Environment-Setup)\
 ❓ [FAQ]
 ### 🔨 For Developers
 📏 [Scripting Standards](https://github.com/The-Grand-Combination/The-Grand-Campaign-EU5/wiki/Scripting-Standard)\
