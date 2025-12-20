@@ -87,7 +87,7 @@ Break large script blocks into modular blocks
 
 ## Performance
 
-Loops should be justified with a comment\
+Loops, if not implemented properly, can create massive performance hogs, especially if they contain large script blocks. Loops should be justified with a comment.\
 Avoid daily updates unless essential
 
 ## Naming Conventions
