@@ -1,4 +1,5 @@
-### 🧭 Navigation
+## 🧭 Navigation
+### ⏩ Quick Access
 * [Home](https://github.com/The-Grand-Combination/The-Grand-Campaign-EU5/wiki)
 * [Documentation Index (External document)]
 * [Project Charter (External document)](https://docs.google.com/document/d/1DyzNKZ6lQJXdMoqjxNLzCSHM2DfIlZa-ODHeiEEwWVY/edit?usp=sharing)
@@ -35,6 +36,11 @@
 * [Asia]
 * [Africa]
 * [Australia & Oceania]
+
+### 🔬 Research
+* [Sources]
+* [Map Info]
+* [Demographic Data]
 
 ### 🔗 Links
 * [Task Tracker](https://github.com/orgs/The-Grand-Combination/projects/6)
