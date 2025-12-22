@@ -3,7 +3,16 @@
 > [!IMPORTANT]
 > **This page is a Work in Progress! If you could help us add more information, please do so by submitting a PR.**
 
-Maintaining a high-autonomy environment without evolving into chaos, a set of standards and rules for workflow and contributions is required. This page outlines how to write code that gets merged and how to work with the repository without breaking a branch.
+To maintain a high-autonomy environment without evolving into chaos, a set of standards and rules for workflow and contributions is required. This page outlines how to write code that gets merged and how to work with the repository without breaking a branch.
+
+## Tools & Setup
+
+The team recommends the use of the following tools to speed up modding processes.
+
+* Editor: Visual Studio Code
+  * Extensions: CWTools for syntax highlighting and error checking.
+* Git Client: GitHub Desktop or VSCode's integrated Git.
+* Image Editor: Paint.Net for visual elements. GIMP for map.
 
 ## Work Lane System
 
@@ -77,9 +86,33 @@ The repository enforces strict naming rules. You must use these prefixes or the 
 `hotfix/quick-fix`: For emergency fixes.
 `epic/large-feature-work`: For large-scale, long-term work.
 
+### Commit Standards
+
+One task = one commit. Do not bundle map fixes with an economy rework.\
+Follow this naming convention to automate patch notes.
+
+* Feat: New mechanics/content.
+* Fix: Bug or logic fixes.
+* Refactor: Code changes without behavior changes.
+* Style: Code formatting and localization.
+* Docs: Documentation updates.
+* Chore: Internal GitHub tasks.
+
+## Coordination Protocol
+
+Most systems are interconnected, and because of this, an impact assessment on new features is needed if your work touches domains outside the main scope.
+
+### Rule
+
+If you are, for example, working on politics, but need to make changes to good values (economy), you must consult the economy coordinator or a developer.
+
+### Restriction Authority
+
+Coordinators and developers have the right to temporarily restrict changes to specific files/domains if they are undergoing heavy rework, to prevent merge conflicts and systems breaking.
+
 ## Scripting Standards
 
-Code must be readable by anyone taking a look at it. If only you can understand it, you need to explain it.
+Code must be readable by anyone reading it. If only you can understand it, you need to explain it.
 
 ### Formatting and Syntax
 
@@ -100,3 +133,54 @@ Code must be readable by anyone taking a look at it. If only you can understand 
   * Good: `factor = liberal_consciousness_modifier`
   * Bad: `factor = 1.5`
 * Avoid deep nesting, break complex logic into modules.
+* Do not use global scopes or daily updates unless absolutely necessary. Justify high-cost loops with comments.
+
+### Commenting Standards
+
+* Explain what the script does, on a general level.
+  * `# Liberal consciousness from met needs`
+* Explain math and other non-evident variables.
+  * `# consciousness_multiplier = base_value * current_value`
+* Write header comments for large, related script blocks.
+  * `# These scripts calculate Pop consciousness based on ideology`
+
+## Localization Standards
+
+Localization needs to be era and context aware. Unless part of an Easter Egg or contextually appropriate, localization must:
+
+* Be mildly formal, concise, and era-relevant.
+* Not contain modern slang (vibes, based, etc.)
+* Be sorted alphanumerically within files.
+
+### Examples
+
+#### Good
+
+"Turmoil in Vienna. Academics have erected barricades... [name] has fled the city."
+
+#### Bad
+
+"The vibes are off in Vienna. Metternich ran away in 1848!"
+
+
+
+## Pull Request Standards
+
+We encourage submitting draft PRs for unfinished work to get early feedback.
+
+### Definition of Done
+
+A feature is only considered to be complete if:
+
+* Logic works as intended.
+* Localization is present.
+* Visuals use at least placeholder assets.
+* No debug code is present.
+
+### Documentation
+
+Every Pull Request requires a short summary; you don't need a wall of text, but you must answer:
+
+* What was changed?
+* Why does it matter?
+* Does it break save games?
