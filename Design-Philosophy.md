@@ -3,6 +3,8 @@
 > [!IMPORTANT]
 > **This page is a Work in Progress! If you could help us add more information, please do so by submitting a PR.**
 
+The project's design philosophies and its constraints are defined here, ranging from the conceptual design of the mod to the management methodologies of the project.
+
 ## Main Goal
 
 The goal of The Grand Campaign is to create the definitive simulation of the Victorian Era, rendering Victoria II obsolete not by changing its spirit, but by perfecting its execution.\
@@ -100,3 +102,7 @@ This is a total conversion mod. Exclusive control over core game files is a must
 ### Incompatibility
 
 Incompatibility with most mods is expected, we cannot compromise our simulation to maintain compatibility with other mods. And while core files will need to be in control of the mod, we still keep a compatibility layer with files the mod doesn't touch, namely visual elements and map.
+
+### Submod Ecosystem
+
+The community is welcomed and encouraged to create submods and use our mod as a base framework to build upon.
