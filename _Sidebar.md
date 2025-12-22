@@ -4,7 +4,7 @@ This section contains some of the most important pages users may want to check o
 
 ### ⏩ Quick Access
 * [Home](https://github.com/The-Grand-Combination/The-Grand-Campaign-EU5/wiki)
-* [Documentation Index (External document)]
+* [Documentation Index]
 * [Project Charter (External document)](https://docs.google.com/document/d/1DyzNKZ6lQJXdMoqjxNLzCSHM2DfIlZa-ODHeiEEwWVY/edit?usp=sharing)
 * [Onboarding Guide (External document)](https://docs.google.com/document/d/14tZWYnv09aZ1r9dAnVOeUPJ5hwBTYKkXaAuYpicopcw/edit?usp=sharing)
 * [FAQ]
