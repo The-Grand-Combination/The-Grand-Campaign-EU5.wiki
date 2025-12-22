@@ -101,7 +101,7 @@ This is a total conversion mod. Exclusive control over core game files is a must
 
 ### Incompatibility
 
-Incompatibility with most mods is expected, we cannot compromise our simulation to maintain compatibility with other mods. And while core files will need to be in control of the mod, we still keep a compatibility layer with files the mod doesn't touch, namely visual elements and map.
+Incompatibility with most mods is expected, we cannot compromise our simulation to maintain compatibility with other mods. And while core files will need to be in control of the mod, we still keep a compatibility layer with files the mod doesn't touch, namely visual elements and map graphics.
 
 ### Submod Ecosystem
 
