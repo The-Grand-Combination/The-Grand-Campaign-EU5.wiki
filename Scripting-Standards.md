@@ -1,4 +1,5 @@
-**This page is a Work in Progress! If you could help us add more information, please do by submitting a PR.**
+> [!IMPORTANT]
+> **This page is a Work in Progress! If you could help us add more information, please do so by submitting a PR.**
 
 # Readability
 
