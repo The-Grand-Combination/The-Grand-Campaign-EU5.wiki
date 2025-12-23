@@ -31,7 +31,7 @@ Tasks are categorized into lanes to determine the level of scrutiny and autonomy
 <tr>
 <td>🟢Express</td>
 <td>
-Isolated content, map fixes, typos, localization, visual tweaks
+Isolated flavor content/mechanics, map fixes, typos, localization, visual tweaks
 </td>
 <td>High</td>
 <td>
@@ -106,9 +106,9 @@ Most systems are interconnected, and because of this, an impact assessment on ne
 
 If you are, for example, working on politics, but need to make changes to good values (economy), you must consult the economy coordinator or a developer.
 
-### Restriction Authority
+### Guardrails Protocol
 
-Coordinators and developers have the right to temporarily restrict changes to specific files/domains if they are undergoing heavy rework, to prevent merge conflicts and systems breaking.
+Coordinators may request a temporary freeze to new features or specific files if they are undergoing heavy rework; this is to prevent major merge conflicts and systems from breaking, causing bottlenecks.
 
 ## Scripting Standards
 
