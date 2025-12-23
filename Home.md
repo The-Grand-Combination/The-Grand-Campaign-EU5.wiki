@@ -40,6 +40,7 @@ The rules, hierarchies, and rights of the project, its contributors, and the com
 [Project Charter](https://docs.google.com/document/d/1DyzNKZ6lQJXdMoqjxNLzCSHM2DfIlZa-ODHeiEEwWVY/edit?usp=sharing): The project's full constitution. The justification for the project's existence, and the high-level mandates, scopes, constraints and goals of its execution are explained here.\
 [[Design Philosophy]]: Design philosophies and rules for the execution of the project on a conceptual level.\
 [Community Guide](https://docs.google.com/document/d/14tZWYnv09aZ1r9dAnVOeUPJ5hwBTYKkXaAuYpicopcw/edit?usp=sharing): The governance structure and the work initiatives of the team and the project.\
+[CODE_OF_CONDUCT.md](https://github.com/The-Grand-Combination/The-Grand-Campaign-EU5/blob/main/CODE_OF_CONDUCT.md): Community rules for behavior and conflict resolution.\
 [License](https://github.com/The-Grand-Combination/The-Grand-Campaign-EU5/blob/main/LICENSE.md): Legal document of permissions regarding asset usage and distribution.
 
 ### 🧰 Project Workshop
@@ -47,6 +48,7 @@ The rules, hierarchies, and rights of the project, its contributors, and the com
 Manuals and guidelines for the execution of the project.
 
 [[Technical Standards]]: General rules for work lanes, PRs, and work coordination.\
+[CONTRIBUTING.md](https://github.com/The-Grand-Combination/The-Grand-Campaign-EU5/blob/main/CONTRIBUTING.md): Quick start guide for contributors. Includes repository rules and basics.\
 [[Environment Setup]]: Standards and recommendations for setting up your work environment.\
 [[Scripting standards]]: Guidelines, conventions, and standards for code.\
 [[Tooling]]: Guides and standards for tools used to aid in the development process.\
@@ -85,7 +87,7 @@ Tools for managing the project itself and its workflow.
 
 [Task Tracker](https://github.com/orgs/The-Grand-Combination/projects/6): Live view of all active issues and tasks.\
 [[Task Tracker Guide]]: Manual on how to use the Task Tracker.\
-[README](https://github.com/The-Grand-Combination/The-Grand-Campaign-EU5/blob/main/README.md): Public-facing document of features list and installation.\
+[README.md](https://github.com/The-Grand-Combination/The-Grand-Campaign-EU5/blob/main/README.md): Public-facing document of features list and installation.\
 [[Release Management]]: Guides and protocols for versioning, release mirrors, and public announcements.\
 [[Documentation Meta]]: Standards and rules for storing and making project documentation.
 
