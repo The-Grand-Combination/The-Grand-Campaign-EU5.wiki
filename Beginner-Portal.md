@@ -57,7 +57,7 @@ This project is a high-trust environment. You can contribute without worrying ab
 - Create a new branch for your new additions (e.g., feat/paraguay-flavor).
 - Make your changes.
 - Push your changes to GitHub and open a Draft Pull Request.<sup>[b]</sup>
-- A team member will look at your contributions.<sup>[c]</sup> We will help you indiate areas to improve, and reinforce good practices.
+- A team member will look at your contributions.<sup>[c]</sup> We will help you indicate areas to improve, and reinforce good practices.
 
 > [!TIP]
 > [b] In GitHub terms, a Draft PR means that your work isn't yet done, but want us to take a look at it. This is the best way to get help.
@@ -70,7 +70,7 @@ This project is a high-trust environment. You can contribute without worrying ab
 
 You do not need to sit silently and suffer. The team is here to help, and so is the community.
 
-- Technical question? Ping @Legislator or @Deputy in #modding-general.
+- Technical question? Ping @Legislator or @Deputy (Senior and junior developers) in #modding-general.
 - History/research question? Ask in #research-general.
 - Need help with GitHub? Read the [[Guide to Using GitHub]] or ask a @Legislator/@Deputy in #modding-general.
 
