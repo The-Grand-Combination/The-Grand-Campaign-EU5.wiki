@@ -9,7 +9,7 @@ You don't need to be a professional programmer or have a masters in history to h
 If you wish to get your hands dirty right away, follow this checklist. Anyone who follows this is guaranteed to be on the right path to greatness.
 
 - [ ] Get the tools: Install [VS Code](https://code.visualstudio.com/) and [GitHub Desktop](https://desktop.github.com/download/). (See [[Environment Setup Guide]])
-- [ ] Join our [Discord Server](https://discord.gg/DmuJcP3hrv) and introduce yourself in #modding-general.
+- [ ] Join our [Discord Server](https://discord.gg/DmuJcP3hrv) and introduce yourself in `#modding-general`.
 - [ ] Go to our [Task Tracker](https://github.com/orgs/The-Grand-Combination/projects/6/views/2) and look for a beginner task.<sup>[a]</sup>
 - [ ] Claim the task by commenting /assign on the issue.
 - [ ] Fix a typo, change a color, or change an event value.
@@ -24,7 +24,7 @@ Not sure where to fit in? We have different lanes and domains of work to special
 
 ### ✍️ For Writers & Historians
 
-You love researching, know the specifics of an obscure political event, or simply want to write flavorful text.
+You love researching, know the specifics of an obscure political event, or simply want to write flavorful narrations.
 
 - Create events, write localization, and help design new content.
 - Low to medium technical skill. Most of the times you'll copy-paste already existing content and change text.
@@ -70,9 +70,9 @@ This project is a high-trust environment. You can contribute without worrying ab
 
 You do not need to sit silently and suffer. The team is here to help, and so is the community.
 
-- Technical question? Ping @Legislator or @Deputy (Senior and junior developers) in #modding-general.
-- History/research question? Ask in #research-general.
-- Need help with GitHub? Read the [[Guide to Using GitHub]] or ask a @Legislator/@Deputy in #modding-general.
+- Technical question? Ping @Legislator or @Deputy (Senior and junior developers) in `#modding-general`.
+- History/research question? Ask in `#research-general`.
+- Need help with GitHub? Read the [[Guide to Using GitHub]] or ask a @Legislator/@Deputy in `#modding-general`.
 
 ## 📚 Reading Help
 
