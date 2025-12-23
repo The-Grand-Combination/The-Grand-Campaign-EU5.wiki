@@ -65,7 +65,7 @@ All complexity requires clarity and an explanation. Users must always understand
 
 When designing a script, event, modifier, or situation, developers must always adhere to causal materialism. This means:
 
-* **NO** to abstract buttons, and instant problem-solvers like mana points.
+* **NO** to abstract buttons, contextless events, and instant problem-solvers like mana points.
 * **YES** to process-driven outcomes, and material conditions that define situations.
 
 _Processes define conditions, conditions create outcomes, and outcomes alter processes._
@@ -75,8 +75,8 @@ _Processes define conditions, conditions create outcomes, and outcomes alter pro
 Avoiding scope creep and ensuring the project actually progresses is critical for long-term survival, so a definition of what will NOT be done is necessary.
 
 * Content beyond 1900 is out of scope during the initial phases of development.
-* Base game mechanics cannot be removed or altered to the point of unrecognition.
-* The base game features 20k+ locations, map hyper-granularity beyond moving locations and adjusting borders is out of scope.
+* Base game mechanics cannot be removed or altered to the point of unrecognition<sup>[a](#notes)</sup>.
+* The base game features 20k+ locations. Map hyper-granularity beyond moving locations and adjusting borders is out of scope.
 * Functional code and mechanics take precedence over visual elements.
 
 ## Development Pillars
@@ -106,3 +106,11 @@ Incompatibility with most mods is expected, we cannot compromise our simulation 
 ### Submod Ecosystem
 
 The community is welcomed and encouraged to create submods and use our mod as a base framework to build upon.
+
+## See Also
+
+## Notes
+
+[a.](#scope-constraints) This constraint can be more flexible in a way that users can still propose and design better implementation alternatives for these mechanics.
+
+## References
