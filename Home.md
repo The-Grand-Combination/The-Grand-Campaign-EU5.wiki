@@ -68,6 +68,7 @@ A dive into the design principles of the project and their translation into prac
 Taking a deep dive into the archives of the Victorian Era.
 
 [[Research Manual]]: Best practices for performing research and looking up information.\
+[[Research Archive]]: Central hub for storing historical sources for future reference.\
 [[Demographic Data]]: Information about the amount of people and their characteristics as of 1836.1.1.\
 [[Mapping Information]]: Research related to international and national borders and other features.
 
