@@ -7,13 +7,6 @@ This page is a centralized table of contents for all project documentation, from
 
 Quick links to visit common pages.
 
-> [!TIP]
-> **New here? Start in 15 Minutes**
-> - [x] Read this page (you're here!)
-> - [ ] Pick one beginner task
-> - [ ] Join Discord and introduce yourself
-> - [ ] Submit anything, even a typo fix
-
 ### 👋 For New Contributors
 🏡 [[Beginner Portal]]\
 📖 [Onboarding Guide](https://docs.google.com/document/d/14tZWYnv09aZ1r9dAnVOeUPJ5hwBTYKkXaAuYpicopcw/edit?usp=sharing)\
