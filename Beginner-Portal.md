@@ -64,7 +64,7 @@ This project is a high-trust environment. You can contribute without worrying ab
 
 > [!NOTE]
 > [c] You cannot break the mod.\
-> If you accidentally delete files or break a system, don't worry. We can revert the changes with one click; don't be afraid to experiment and ask for help.
+> If you accidentally delete files or break a system, don't worry. We can revert the changes with one click; don't be afraid to experiment and ask for help. Yes, we do actually test stuff before releasing it (well, most of the time).
 
 ## 🆘 I'm Stuck! Who do I Ask? Where Can I Get Help?
 
